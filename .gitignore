@@ -1,0 +1,30 @@
+# Data & datasets
+data/
+dataset/
+datasets/
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.tar
+*.tar.gz
+
+# Models & artifacts
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs & outputs
+*.log
+outputs/
+results/
+
+# Environment
+.env
+venv/
+__pycache__/
